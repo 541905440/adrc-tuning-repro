@@ -1,0 +1,814 @@
+{
+ "anchors": {
+  "W2096166399": {
+   "id": "W2096166399",
+   "title": "A practical tutorial on the use of nonparametric statistical tests as a methodology for co",
+   "year": 2011,
+   "cites": 5938
+  },
+  "W2165466912": {
+   "id": "W2165466912",
+   "title": "Advanced nonparametric tests for multiple comparisons in the design of experiments in comp",
+   "year": 2009,
+   "cites": 2445
+  },
+  "W2156773695": {
+   "id": "W2156773695",
+   "title": "A study on the use of non-parametric tests for analyzing the evolutionary algorithms’ beha",
+   "year": 2008,
+   "cites": 1850
+  },
+  "W4252684946": {
+   "id": "W4252684946",
+   "title": "Individual Comparisons by Ranking Methods",
+   "year": 1945,
+   "cites": 20452
+  },
+  "W2041282815": {
+   "id": "W2041282815",
+   "title": "Use of Ranks in One-Criterion Variance Analysis",
+   "year": 1952,
+   "cites": 17373
+  },
+  "W3183926510": {
+   "id": "W3183926510",
+   "title": "Global optimization using random embeddings",
+   "year": 2022,
+   "cites": 22
+  },
+  "W3004853108": {
+   "id": "W3004853108",
+   "title": "Understanding the problem space in single-objective numerical optimization using explorato",
+   "year": 2020,
+   "cites": 90
+  },
+  "W2916083864": {
+   "id": "W2916083864",
+   "title": "Benchmark Functions for the CEC’2013 Special Session and Competition on Large-Scale Global",
+   "year": null,
+   "cites": 567
+  },
+  "W1503296932": {
+   "id": "W1503296932",
+   "title": "A Restart CMA Evolution Strategy With Increasing Population Size",
+   "year": 2005,
+   "cites": 1218
+  },
+  "W2151554678": {
+   "id": "W2151554678",
+   "title": "No free lunch theorems for optimization",
+   "year": 1997,
+   "cites": 16710
+  },
+  "W2531654114": {
+   "id": "W2531654114",
+   "title": "Cooperative co-evolutionary algorithms for large-scale optimization",
+   "year": 2016,
+   "cites": 5
+  }
+ },
+ "rows": [
+  {
+   "doi": "10.3390/machines11020144",
+   "title": "Predictive Extended State Observer-Based Active Disturbance Rejection Control for Systems with ",
+   "year": 2023,
+   "venue": "Machines",
+   "cites": 26,
+   "n_refs": 45,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3934/jimo.2024166",
+   "title": "A rule of robust optimal parameter tuning of Active Disturbance Rejection Control based on seco",
+   "year": 2024,
+   "venue": "Journal of Industrial and Management Opt",
+   "cites": 9,
+   "n_refs": 23,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1007/s13369-026-11566-7",
+   "title": "A Multi-Stage Optimized Adaptive Control Framework for Quadcopter Trajectory Tracking Under Win",
+   "year": 2026,
+   "venue": "Arabian Journal for Science and Engineer",
+   "cites": 0,
+   "n_refs": 38,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e29579",
+   "title": "Multi-loop active disturbance rejection control and PID control strategy for poultry house base",
+   "year": 2024,
+   "venue": "Heliyon",
+   "cites": 34,
+   "n_refs": 48,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.cles.2024.100159",
+   "title": "Enhancing Wind Energy Conversion Efficiency: A Novel MPPT Approach Using P&O with ADRC Controll",
+   "year": 2024,
+   "venue": "Cleaner Energy Systems",
+   "cites": 17,
+   "n_refs": 38,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/pr13051436",
+   "title": "Optimization of Active Disturbance Rejection Controller for Distillation Process Based on Quant",
+   "year": 2025,
+   "venue": "Processes",
+   "cites": 5,
+   "n_refs": 29,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/en17061438",
+   "title": "Active Disturbance Rejection Control Design with Sensitivity Constraint for Drum Water Level",
+   "year": 2024,
+   "venue": "Energies",
+   "cites": 3,
+   "n_refs": 34,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/drones6090229",
+   "title": "Fractional-Order Linear Active Disturbance Rejection Control Design and Optimization Based Impr",
+   "year": 2022,
+   "venue": "Drones",
+   "cites": 33,
+   "n_refs": 31,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/access.2024.3453944",
+   "title": "Enhancing Trajectory Tracking and Vibration Control of Flexible Robots With Hybrid Fuzzy ADRC a",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "cites": 50,
+   "n_refs": 43,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/act12030119",
+   "title": "Robust Liquid Level Control of Quadruple Tank System: A Nonlinear Model-Free Approach",
+   "year": 2023,
+   "venue": "Actuators",
+   "cites": 18,
+   "n_refs": 31,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/pr11061712",
+   "title": "Active Disturbance Rejection Control of Five-Phase Motor Based on Parameter Setting of Genetic ",
+   "year": 2023,
+   "venue": "Processes",
+   "cites": 12,
+   "n_refs": 22,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.71058/jodac.v10i03010",
+   "title": "PERFORMANCE COMPARISON OF OPTIMIZED PID CONTROLLERS AND ADVANCED CONTROLLERS (ADRC AND MRAC) FO",
+   "year": 2026,
+   "venue": "",
+   "cites": 0,
+   "n_refs": 13,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/pr14223705",
+   "title": "GSWOA-Tuned Nonlinear Active Disturbance Rejection Control for Wellhead Backpressure Regulation",
+   "year": 2026,
+   "venue": "Processes",
+   "cites": 0,
+   "n_refs": 18,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/electronics13224386",
+   "title": "Research on Quadrotor Control Based on Genetic Algorithm and Particle Swarm Optimization for PI",
+   "year": 2024,
+   "venue": "Electronics",
+   "cites": 27,
+   "n_refs": 31,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1177/00202940241240408",
+   "title": "Application research on improved genetic algorithm and active disturbance rejection control on ",
+   "year": 2024,
+   "venue": "Measurement and Control",
+   "cites": 12,
+   "n_refs": 19,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.2352/j.imagingsci.technol.2026.70.3.030403",
+   "title": "Research on Tension Control Strategy for Unwinding System of Lithium Battery Separator Slitting",
+   "year": 2026,
+   "venue": "Journal of Imaging Science and Technolog",
+   "cites": 0,
+   "n_refs": 16,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.35633/inmateh-78-39",
+   "title": "OPTIMIZED LINEAR ACTIVE DISTURBANCE REJECTION CONTROL OF SERVO VALVE-CONTROLLED CYLINDER SYSTEM",
+   "year": 2026,
+   "venue": "INMATEH Agricultural Engineering",
+   "cites": 1,
+   "n_refs": 19,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e28911",
+   "title": "Anti-disturbance control design of Exoskeleton Knee robotic system for rehabilitative care",
+   "year": 2024,
+   "venue": "Heliyon",
+   "cites": 37,
+   "n_refs": 60,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1038/s41598-025-85481-6",
+   "title": "A high-speed MPPT based horse herd optimization algorithm with dynamic linear active disturbanc",
+   "year": 2025,
+   "venue": "Scientific Reports",
+   "cites": 24,
+   "n_refs": 63,
+   "n_anchor": 1,
+   "anchors": [
+    "No free lunch theorems for optimization"
+   ]
+  },
+  {
+   "doi": "10.24425/bpasts.2027.7725",
+   "title": "Robust Fractional-Order Control of Manipulators Based on SMC-ADRC Dynamic Coordination and Inte",
+   "year": 2026,
+   "venue": "Bulletin of the Polish Academy of Scienc",
+   "cites": 0,
+   "n_refs": 26,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1088/2631-8695/ae9fba",
+   "title": "Neuro-fuzzy active disturbance rejection control for precision tension and guiding in battery e",
+   "year": 2026,
+   "venue": "Engineering Research Express",
+   "cites": 0,
+   "n_refs": 37,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/drones10030210",
+   "title": "Robust Attitude Tracking for Fixed-Wing Unmanned Aerial Vehicles Using Improved Active Disturba",
+   "year": 2026,
+   "venue": "Drones",
+   "cites": 5,
+   "n_refs": 34,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/access.2024.3486740",
+   "title": "Online and Offline Parameter Optimization of SCR Denitration Control in Power Plants",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "cites": 1,
+   "n_refs": 21,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1063/5.0242795",
+   "title": "Research on inter-plant weeding control in peanut at LADRC based on IACO-PSO optimization",
+   "year": 2024,
+   "venue": "AIP Advances",
+   "cites": 0,
+   "n_refs": 26,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/tie.2024.3519561",
+   "title": "Integrated Control Strategy of Bearingless Switched Reluctance Motor Based on Active Disturbanc",
+   "year": 2025,
+   "venue": "IEEE Transactions on Industrial Electron",
+   "cites": 11,
+   "n_refs": 17,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/joe.2024.3353413",
+   "title": "ADRC-Based Underwater Navigation Control and Parameter Tuning of an Amphibious Multirotor Vehic",
+   "year": 2024,
+   "venue": "IEEE Journal of Oceanic Engineering",
+   "cites": 30,
+   "n_refs": 22,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1177/10775463261479292",
+   "title": "PreFuzzy-LADRC fusion control for magnetorheological semi-active suspension based on binocular ",
+   "year": 2026,
+   "venue": "Journal of Vibration and Control",
+   "cites": 0,
+   "n_refs": 30,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/technologies12110226",
+   "title": "Optimized Energy Management Strategy for an Autonomous DC Microgrid Integrating PV/Wind/Battery",
+   "year": 2024,
+   "venue": "Technologies",
+   "cites": 35,
+   "n_refs": 44,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/electronics13173436",
+   "title": "Research on Active Disturbance Rejection Control with Parameter Tuning for Permanent Magnet Syn",
+   "year": 2024,
+   "venue": "Electronics",
+   "cites": 18,
+   "n_refs": 28,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/wind6040056",
+   "title": "Genetic Algorithm-Optimized Active Disturbance Rejection Control for Robust Voltage Regulation ",
+   "year": 2026,
+   "venue": "Wind",
+   "cites": 0,
+   "n_refs": 27,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/wevj17090450",
+   "title": "Active Disturbance Rejection Versus Model Predictive Controllers for CC–Taper Bidirectional EV ",
+   "year": 2026,
+   "venue": "World Electric Vehicle Journal",
+   "cites": 0,
+   "n_refs": 17,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/drones10070532",
+   "title": "Robust Attitude Control of Fixed-Wing UAVs Under Near-Envelope Conditions Using a Hierarchical ",
+   "year": 2026,
+   "venue": "Drones",
+   "cites": 2,
+   "n_refs": 31,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.54254/2755-2721/2026.bj32495",
+   "title": "Enhancing PID Performance in Mechatronic Systems via Fuzzy Logic and Intelligent Algorithms",
+   "year": 2026,
+   "venue": "Applied and Computational Engineering",
+   "cites": 0,
+   "n_refs": 0,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/agriculture14091544",
+   "title": "Linear Active Disturbance Rejection Control System for the Travel Speed of an Electric Reel Spr",
+   "year": 2024,
+   "venue": "Agriculture",
+   "cites": 43,
+   "n_refs": 43,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/access.2021.3099904",
+   "title": "Power System Load Frequency Active Disturbance Rejection Control via Reinforcement Learning-Bas",
+   "year": 2021,
+   "venue": "IEEE Access",
+   "cites": 23,
+   "n_refs": 40,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1038/s41598-024-72156-x",
+   "title": "An improve nonlinear robust control approach for robotic manipulators with PSO-based global opt",
+   "year": 2024,
+   "venue": "Scientific Reports",
+   "cites": 22,
+   "n_refs": 57,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/e23070888",
+   "title": "PD-Based Optimal ADRC with Improved Linear Extended State Observer",
+   "year": 2021,
+   "venue": "Entropy",
+   "cites": 21,
+   "n_refs": 36,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/act15110601",
+   "title": "Hierarchical Coordinated Path-Following Control of Four-Wheel Steer-by-Wire Vehicles with Corne",
+   "year": 2026,
+   "venue": "Actuators",
+   "cites": 0,
+   "n_refs": 48,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/wevj17110565",
+   "title": "Control-Oriented Optimization of a BLDC Drive Powered by PEM Fuel Cell for Hydrogen Electric Ve",
+   "year": 2026,
+   "venue": "World Electric Vehicle Journal",
+   "cites": 0,
+   "n_refs": 20,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.dwt.2026.102030",
+   "title": "Multi-objective optimization control of wastewater treatment processes based on predictive even",
+   "year": 2026,
+   "venue": "Desalination and Water Treatment",
+   "cites": 0,
+   "n_refs": 34,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1177/09544062261492016",
+   "title": "Fixed-time sliding mode control with nonlinear disturbance estimation for active suspension via",
+   "year": 2026,
+   "venue": "Proceedings of the Institution of Mechan",
+   "cites": 0,
+   "n_refs": 59,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.17587/mau.27.477-485",
+   "title": "Robust Quadrotor Attitude Control via Feedback Linearization and Enhanced High Order Sliding Mo",
+   "year": 2026,
+   "venue": "Mekhatronika Avtomatizatsiya Upravlenie",
+   "cites": 0,
+   "n_refs": 29,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/tcsii.2022.3211838",
+   "title": "Improved Grey Wolf Optimizer Tuned Active Disturbance Rejection Control for Ship Heading",
+   "year": 2022,
+   "venue": "IEEE Transactions on Circuits & Systems ",
+   "cites": 28,
+   "n_refs": 27,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1142/s0218126624502049",
+   "title": "Designing and Application of Modified SCSO-Based LADRC Controller for Dicing Saw Chuck Table Sy",
+   "year": 2024,
+   "venue": "Journal of Circuits Systems and Computer",
+   "cites": 2,
+   "n_refs": 42,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/tec.2026.3709076",
+   "title": "Adaptive PMLSM Control via Hybrid Extended State Observer Repetitive Control Optimized by Impro",
+   "year": 2026,
+   "venue": "IEEE Transactions on Energy Conversion",
+   "cites": 0,
+   "n_refs": 0,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.17683/ijomam/issue21.38",
+   "title": "SHIP CONTROL TECHNOLOGY COMBINING THREE DEGREE OF FREEDOM ADRC AND GWO",
+   "year": 2025,
+   "venue": "International Journal of Mechatronics an",
+   "cites": 0,
+   "n_refs": 21,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/access.2024.3358425",
+   "title": "Frequency Regulation in Interconnected Power System Through Enhanced Beluga Whale Optimized Fla",
+   "year": 2024,
+   "venue": "IEEE Access",
+   "cites": 22,
+   "n_refs": 43,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1002/cpe.70831",
+   "title": "Rubber Extrusion Temperature Control via Fuzzy‐Smith‐ LADRC Optimized With an Improved Multi‐St",
+   "year": 2026,
+   "venue": "Concurrency and Computation Practice and",
+   "cites": 0,
+   "n_refs": 38,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1371/journal.pone.0315457",
+   "title": "Adaptive robust position control scheme for an electromagnetic levitation system with experimen",
+   "year": 2025,
+   "venue": "PLoS ONE",
+   "cites": 0,
+   "n_refs": 8,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1093/tse/tdac037",
+   "title": "Linear active disturbance rejection control of heavy-haul train operation based on an interval ",
+   "year": 2022,
+   "venue": "Transportation Safety and Environment",
+   "cites": 9,
+   "n_refs": 22,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1088/1361-6501/ae5cc3",
+   "title": "Friction disturbance model-based enhancement and optimization of active disturbance rejection c",
+   "year": 2026,
+   "venue": "Measurement Science and Technology",
+   "cites": 2,
+   "n_refs": 33,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/electronics13071268",
+   "title": "Load Frequency Active Disturbance Rejection Control Based on Improved Particle Swarm Optimizati",
+   "year": 2024,
+   "venue": "Electronics",
+   "cites": 18,
+   "n_refs": 20,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/en15176178",
+   "title": "Active Disturbance Rejection Control for Wind Turbine Fatigue Load",
+   "year": 2022,
+   "venue": "Energies",
+   "cites": 12,
+   "n_refs": 34,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1504/ijhvs.2022.125361",
+   "title": "Linear-control vs. ADRC for automatic management of the handling-comfort contradiction of a qua",
+   "year": 2022,
+   "venue": "International Journal of Heavy Vehicle S",
+   "cites": 11,
+   "n_refs": 0,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.17587/mau.23.367-375",
+   "title": "Managing the Handling-Comfort Trade-Off of a Quarter Car Suspension System using Active Disturb",
+   "year": 2022,
+   "venue": "Mekhatronika Avtomatizatsiya Upravlenie",
+   "cites": 5,
+   "n_refs": 16,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/tpel.2023.3340265",
+   "title": "Active Disturbance Rejection Control of Bearingless Permanent Magnet Slice Motor Based on RPROP",
+   "year": 2023,
+   "venue": "IEEE Transactions on Power Electronics",
+   "cites": 14,
+   "n_refs": 21,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/tie.2022.3225829",
+   "title": "Multiscenarios Parameter Optimization Method for Active Disturbance Rejection Control of PMSM B",
+   "year": 2022,
+   "venue": "IEEE Transactions on Industrial Electron",
+   "cites": 78,
+   "n_refs": 35,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.cja.2021.05.010",
+   "title": "A multi-strategy pigeon-inspired optimization approach to active disturbance rejection control ",
+   "year": 2021,
+   "venue": "Chinese Journal of Aeronautics",
+   "cites": 71,
+   "n_refs": 33,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/machines10080599",
+   "title": "Application of the Gray Wolf Optimization Algorithm in Active Disturbance Rejection Control Par",
+   "year": 2022,
+   "venue": "Machines",
+   "cites": 26,
+   "n_refs": 49,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/act12050209",
+   "title": "Sliding Mode Active Disturbance Rejection Control of Permanent Magnet Synchronous Motor Based o",
+   "year": 2023,
+   "venue": "Actuators",
+   "cites": 16,
+   "n_refs": 17,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/electronics12061455",
+   "title": "Active Disturbance Rejection Control of Bearingless Permanent Magnet Synchronous Motor Based on",
+   "year": 2023,
+   "venue": "Electronics",
+   "cites": 16,
+   "n_refs": 18,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/aerospace9060313",
+   "title": "Trajectory Tracking Based on Active Disturbance Rejection Control for Compound Unmanned Aircraf",
+   "year": 2022,
+   "venue": "Aerospace",
+   "cites": 16,
+   "n_refs": 25,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1109/access.2021.3056561",
+   "title": "Maritime Buoyage Inspection System Based on an Unmanned Aerial Vehicle and Active Disturbance R",
+   "year": 2021,
+   "venue": "IEEE Access",
+   "cites": 15,
+   "n_refs": 42,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.ijhydene.2024.02.325",
+   "title": "Fast DC-link voltage control based on power flow management using linear ADRC combined with hyb",
+   "year": 2024,
+   "venue": "International Journal of Hydrogen Energy",
+   "cites": 52,
+   "n_refs": 64,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/app122010558",
+   "title": "Speed Tracking Control of High-Speed Train Based on Particle Swarm Optimization and Adaptive Li",
+   "year": 2022,
+   "venue": "Applied Sciences",
+   "cites": 22,
+   "n_refs": 34,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.apm.2025.116667",
+   "title": "Anti-crosswind lateral landing guidance for civil aircraft using adaptive particle swarm optimi",
+   "year": 2025,
+   "venue": "Applied Mathematical Modelling",
+   "cites": 20,
+   "n_refs": 31,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.3390/aerospace10020151",
+   "title": "Performance-Seeking Control of Aero-Propulsion System Based on Intelligent Optimization and Act",
+   "year": 2023,
+   "venue": "Aerospace",
+   "cites": 9,
+   "n_refs": 35,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.22201/icat.24486736e.2022.20.5.1920",
+   "title": "Clinical Trajectory control for lower Knee rehabilitation using ADRC method",
+   "year": 2022,
+   "venue": "Journal of Applied Research and Technolo",
+   "cites": 6,
+   "n_refs": 31,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.ifacol.2021.10.206",
+   "title": "Optimization and Control for Variable Cycle Engine Based on Grey Wolf Algorithm",
+   "year": 2021,
+   "venue": "IFAC-PapersOnLine",
+   "cites": 4,
+   "n_refs": 9,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1108/aa-12-2021-0188",
+   "title": "Parameter tuning of auto disturbance rejection controller based on improved glowworm swarm opti",
+   "year": 2022,
+   "venue": "Assembly Automation",
+   "cites": 16,
+   "n_refs": 49,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.13832/j.jnpe.2021.05.0143",
+   "title": "Study on Multivariable Decoupling Control of Small PWR Pressurizer based on Active Disturbance ",
+   "year": 2021,
+   "venue": "核动力工程",
+   "cites": 4,
+   "n_refs": 0,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1007/s12555-021-0062-8",
+   "title": "Grey Wolf Optimization Based Active Disturbance Rejection Control Parameter Tuning for Ship Cou",
+   "year": 2022,
+   "venue": "International Journal of Control Automat",
+   "cites": 34,
+   "n_refs": 44,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.isatra.2022.05.013",
+   "title": "A unified control method combined with improved TSF and LADRC for SRMs Using modified grey wolf",
+   "year": 2022,
+   "venue": "ISA Transactions",
+   "cites": 30,
+   "n_refs": 33,
+   "n_anchor": 0,
+   "anchors": []
+  },
+  {
+   "doi": "10.1016/j.cjche.2021.11.022",
+   "title": "Proportion integral-type active disturbance rejection generalized predictive control for distil",
+   "year": 2022,
+   "venue": "Chinese Journal of Chemical Engineering",
+   "cites": 15,
+   "n_refs": 30,
+   "n_anchor": 0,
+   "anchors": []
+  }
+ ]
+}
