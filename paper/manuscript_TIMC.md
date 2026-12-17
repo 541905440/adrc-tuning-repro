@@ -806,10 +806,10 @@ and/or publication of this article."⟩
 ### Data availability
 
 The simulation code, the Latin-hypercube parameter draws, the per-run result files and the
-analysis scripts that regenerate every table and Figures 1-5 from them are available from the
-corresponding author on reasonable request; no public repository was used. The Simulink model and
-the two Python modules it calls are included in Supplementary S6, and S4.11 lists the scripts
-behind the second-plant and post hoc analyses.
+analysis scripts that regenerate every table and Figures 1-5, with the corpus records and the
+manuscript files, are openly available at https://github.com/541905440/adrc-tuning-repro. The
+Simulink model and the two Python modules it calls are included in Supplementary S6, and S4.11
+lists the scripts behind the second-plant and post hoc analyses.
 
 ### Supplementary material
 
