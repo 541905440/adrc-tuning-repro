@@ -20,7 +20,7 @@ coefficient is needed; and the parameter boxes themselves, which were not touche
 | `a2p/b` | 45 | 40 |
 | `T_s`, horizon | 1.25 × 10⁻⁴ s, 10 s | same |
 | `umax` p90 over 200 LHS points | 1375 | 458 |
-| median IAE over the 200 LHS draws, `mean|e|/r` | 1.10 × 10⁻³ | 1.23 × 10⁻³ |
+| median IAE over the 200 LHS draws, `mean|e|/(r·T)` | 1.10 × 10⁻³ | 1.23 × 10⁻³ |
 
 Bandwidth rises 63% and the damping goes from under- to critically damped, which is a genuine
 change of dynamics, while the two quantities the boxes depend on are held.
@@ -61,21 +61,27 @@ contains `a` explicitly. A plant with a wider bandwidth might spend more of its 
 outside the linear region and retain more of the shape effect. This was tested rather than
 asserted.
 
-The `fal` input recorded is the observer error `e = z1 − y_meas`, the signal the ESO's own
-`fal` acts on, not the tracking error `v1 − z1` that the control law's `fal` acts on. Over the
-same 200 points, on both plants, the fraction of sampled steps with `|e| ≤ δ`, with `δ` taken
-from that point's own `σ`:
+The `fal` input recorded is the control-law error `e1 = v1 − z1` (and `e2 = v2 − z2`), the signal
+the control law's own `fal` acts on, as stored by the `keep_e` hook of `adrc_model.py`. It is not
+the observer error `z1 − y_meas` on which the ESO's `fal` acts, an earlier draft labelled it that
+way in error. `probe_dwell.py` is distributed in S7 with a stride 1/2/10 sensitivity; the same hook
+reproduces the fractions below. Over the same 200 points, on both plants, the fraction of sampled steps with
+`|e| ≤ δ` (the breakpoint `δ`, written `σ` in the model code and in S4.6), with `δ` taken from
+that point's own value:
 
 | | median | interquartile range |
 |---|---|---|
-| Plant A, `\|e\|` | 1.000 | 1.000–1.000 |
-| Plant B, `\|e\|` | 1.000 | 1.000–1.000 |
-| Plant A, `\|e_2\|` | 1.000 | — |
-| Plant B, `\|e_2\|` | 1.000 | — |
+| Plant A, `\|e1\|` | 1.000 | 1.000–1.000 |
+| Plant B, `\|e1\|` | 1.000 | 1.000–1.000 |
+| Plant A, `\|e2\|` | 1.000 | — |
+| Plant B, `\|e2\|` | 1.000 | — |
 
 The explanation fails as a statement about *time*: `fal` is inside its linear region at
 essentially every sampled step on both plants, so the difference between them is not a
-difference in dwell time. It does not fail as a statement about *energy*. The transient that
+difference in dwell time. Sampling sensitivity removes the hook stride as an explanation. Over the
+same 200 points with `keep_e_stride` set to 1 and the trace subsampled at 1, 2 and 10, the median
+fraction is 1.000 for both `e1` and `e2` on both plants at every stride (S7.1), and the machine-readable
+values are supplied there. It does not fail as a statement about *energy*. The transient that
 does leave the band is short but carries a disproportionate share of the integrated error,
 which is why the channel ablation of S4.5 is carried out in energy terms rather than in time.
 The dwell statistic is kept here because it rules out the simplest reading first.
@@ -205,7 +211,7 @@ The bounding is nevertheless not what produces the effect. The 14 pairs (A) and 
 |---|---|---|---|
 | A, `wide` → `gdr2` (total) | −0.0213 | 1.050× | 1.9 × 10⁻⁸ (55 / 5) |
 | A, `wide_fix` → `gdr2_fix` (coordinate effect) | −0.0154 | **1.036×** | 2.4 × 10⁻⁸ (54 / 6) |
-| A, `δ` term (difference of differences) | −0.0072 | 1.017× | 1.2 × 10⁻² (41 / 19) |
+| A, `δ` term (paired-median contrast, not additive) | −0.0072 | 1.017× | 1.2 × 10⁻² (41 / 19) |
 | A, `wide` → `wide_fix` | −0.0050 | 1.012× | 0.043 |
 | A, `gdr2` → `gdr2_fix` | +0.0011 | 0.997× | 0.18 |
 | B, `wide` → `gdr2` (total) | −0.0193 | 1.045× | 1.6 × 10⁻⁹ (53 / 7) |
@@ -214,11 +220,14 @@ The bounding is nevertheless not what produces the effect. The 14 pairs (A) and 
 | B, `wide` → `wide_fix` | −0.0027 | 1.006× | 0.010 |
 | B, `gdr2` → `gdr2_fix` | +0.0005 | 0.999× | 0.59 |
 
-The coordinate effect is 72% of the total on A and 63% on B, and positive in 10 of 10
-algorithm-by-plant pairs (1.015–1.074× on A, 1.011–1.068× on B). The two control arms move in
-opposite directions: pinning `δ` in the coefficient encoding helps slightly, pinning it in the
-gain encoding costs nothing measurable. `δ` is an interfering dimension in one coordinate and
-an inert one in the other; it is not the channel through which the improvement arrives.
+The coordinate contrast is 72% of the total on A and 63% on B by median log-ratio, and positive in
+10 of 10 algorithm-by-plant pairs (1.015–1.074× on A, 1.011–1.068× on B). The `δ` rows are separate
+paired-median contrasts, not an additive partition: each is the median of per-pair differences of
+differences, so they cannot be summed with the coordinate contrast into the total (medians are not
+additive) and no share is claimed for them. The two control arms move in opposite directions:
+pinning `δ` in the coefficient encoding helps slightly, pinning it in the gain encoding costs
+nothing measurable. `δ` is an interfering dimension in one coordinate and an inert one in the
+other; it is not the channel through which the improvement arrives.
 
 Note added with S4.10. These four arms do not hold the attainable set fixed, as the paragraph
 above states. The later matched-set test (`gdr_box`, S4.10) puts the coefficient box on the gain
@@ -294,6 +303,11 @@ plants, so that the coefficient box would keep its meaning on both (S4.1). The f
 however, does not punish `u_ss`. It punishes `RMS(u)`, and the two are not proportional on
 these solutions, so the match does not carry over.
 
+The objective throughout S4.9 is the tuning objective of §4.2,
+`J = mean|e|/(r·T) + λ·RMS(u)/C` with `λ = 0.05` and `C = 2000 N`, not the printed index
+`J_F0` of §3.1; `λ` is the weight the effort term carries in `J`, and `C` the clip it is
+divided by.
+
 ```
 u_ss = (a2p·ref − d)/b     →  (3×0.01 − 0.005)/0.0667 = 0.375
                                (8×0.01 − 0.005)/0.200  = 0.375
@@ -308,7 +322,7 @@ divergent point on either plant):
 | input gain `b` | 0.0667 | 0.200 | 0.333 |
 | median `RMS(u)` | 5.205 | 1.753 | **2.97** |
 | mean `RMS(u)` | 11.231 | 3.764 | 2.98 |
-| median IAE, `mean|e|/r` | 1.097 × 10⁻³ | 1.232 × 10⁻³ | 0.89 |
+| median IAE, `mean|e|/(r·T)` | 1.097 × 10⁻³ | 1.232 × 10⁻³ | 0.89 |
 | steady-state control `u_ss` | 0.375 | 0.375 | 1.00 |
 | median `RMS(u)` / `u_ss` | 13.9 | 4.7 | 2.97 |
 
@@ -406,7 +420,7 @@ by projecting the decoded `b11`, `b12` onto it, with no extra constraint and no 
 evaluation lands in the box, as in `wide`, where the box is a variable bound. It therefore differs
 from `wide` in the coordinate only, and from `gdr_box` in how the box is entered.
 
-| plant | arm | n | median log₁₀ IAE | IQR | span of algorithm medians | η²(A) |
+| plant | arm | n | median log₁₀ IAE | IQR | span of algorithm medians | η²(Alg) |
 |---|---|---:|---:|---:|---:|---:|
 | A | `wide` (coefficient coordinate) | 60 | −3.851 | 0.023 | 1.05× | 0.151 |
 | A | `gdr_box` (gain coordinate, matched set) | 60 | −3.816 | 0.074 | 1.21× | 0.259 |
@@ -450,6 +464,12 @@ with mean projected fractions 92.6% and 88.6% of evaluations. Against `gdr_box` 
 arm wins 51 and 53 of 60 pairs (p = 6.9×10⁻⁹ and 9.8×10⁻⁹) and all twelve seed means on A. The
 main text, Table 7 and §5.5 carry the same values.
 
+The identical contrast on the two plants in Table 7, 1.42× with p = 1.6×10⁻¹¹ on each, is not a
+copied cell: on A the paired ratio of medians is 1.4215 and on B 1.4221, and the two p values
+are independent recomputations. They coincide because all 60 pairs favour the widened box on
+both plants (60/0 with no ties on each) and scipy's `wilcoxon` uses the normal approximation
+above 25 pairs, under which the two-sided p is a function of the sign counts alone; with
+n = 60 and no zero differences it is 1.63×10⁻¹¹ on both.
 ## S4.11 Files
 
 - `stage11_matched_set.py`, `analyze_stage11.py`: S4.10, from `stage11_matched_set.json`
@@ -459,6 +479,9 @@ main text, Table 7 and §5.5 carry the same values.
   `stage12_scoring_feasibility.json` and `stage12_analysis.json`
 - `analyze_stage12_heldout.py`: §6.4 and S5.7 held-out re-scoring of the 240 terminal solutions,
   from `stage12_heldout.json` (criterion in `neutral_criterion.py`)
+- `analyze_stage12_noniae.py`: S5.8, ITAE, RMSE and peak error on the same 240 terminal solutions
+  (no re-optimisation), from `stage12_noniae.json`; the parameters are the archived ones in
+  `stage4_neutral.json` and `stage12_scoring_feasibility.json`
 - `reg_interaction_check.py`: the interaction robustness check of §5.3 and S5.1
 - `cv_coordinate_models.py`: the out-of-sample cross-validation of §5.3 and S5.1, from
   `coordinate_cv.json`

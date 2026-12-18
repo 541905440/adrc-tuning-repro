@@ -5,7 +5,9 @@ was recomputed and no number changed: each is the same table, moved because a 60
 carries fourteen more comfortably than twenty, and because each of the six is quoted term by
 term in the sentence that cites it. Table numbers here are S1–S6, cited from the main text at
 §5.3, §5.5, §6.2, §6.3 and §6.4; Table S7 is a new supplementary table for the 2 × 2 follow-up
-of §6.4 (S5.7).
+of §6.4 (S5.7), Table S8 re-scores the same 240 final solutions on three non-IAE error
+criteria (S5.8), Table S9 is the leave-HHO-out budget sensitivity of §6.1 and D3 (S5.9), and Table
+S10 is the pre-registered three-level factorial with a second objective re-optimised (S5.10).
 
 ---
 
@@ -72,7 +74,7 @@ per-seed paired ratios over 60 pairs per arm, with the count of pairs that impro
 | arm | median Δlog₁₀ IAE | ratio | p | better / worse |
 |---|---|---|---|---|
 | **A**, `wide_fix` → `gdr2_fix`, `δ` fixed | −0.0154 | 1.036× | 2.4×10⁻⁸ | 54 / 6 |
-| **A**, `δ` term (difference of differences) | −0.0072 | 1.017× | 1.2×10⁻² | 41 / 19 |
+| **A**, `δ` term (paired-median contrast, not additive) | −0.0072 | 1.017× | 1.2×10⁻² | 41 / 19 |
 | **A**, total, widened → gain coordinate | −0.0213 | 1.050× | 1.9×10⁻⁸ | 55 / 5 |
 | **B**, `wide_fix` → `gdr2_fix`, `δ` fixed | −0.0122 | 1.029× | 9.4×10⁻⁸ | 52 / 8 |
 | **B**, `δ` term | −0.0095 | 1.022× | 2.3×10⁻³ | 39 / 21 |
@@ -111,22 +113,26 @@ table is the register they sit in, unchanged and including the two that fail.
 
 | id | criterion | observed | verdict |
 |---|---|---|---|
-| **H-A** | η²(A) > 0.10 | **0.0013** | **FAIL** |
-| **H-B** | η²(B) > η²(A) | 0.977 > 0.0013 | **PASS** |
-| **H-C** | η²(C) > 0.10 | — | **not testable (D2)** |
-| **H-D** | Ση² < 0.60 | 0.979 (A + B) | **FAIL** |
+| **H-A** | η²(Alg) > 0.10 | **0.0013** | **FAIL** |
+| **H-B** | η²(Fit) > η²(Alg) | 0.977 > 0.0013 | **PASS** |
+| **H-C** | η²(Fal) > 0.10 | — | **not testable (D2)** |
+| **H-D** | Ση² < 0.60 | 0.979 (Alg + Fit) | **FAIL** |
 
 ---
 
 ## S5.5 Is the external criterion neutral (Table S5)
 
 The 120 final solutions re-scored on a criterion neither fitness optimises, under three
-variants of the held-out scenario. The main text quotes 97% for B, below 0.3% for A, and the factor of 1.4 to 2.0 that the circularity bought the original criterion. The literal-form cell of §6.5 lies outside this re-run, so its 69× stays on the original criterion; the A1 side it is compared against is held-out.
+variants of the held-out scenario. The main text quotes η²(Fit) = 0.970–0.972, η²(Alg) =
+0.0019–0.0027, and the factor of 1.4 to 2.0 that the circularity bought the original criterion.
+The literal-form cell of §6.5 lies outside this re-run; the 69× of Table 10 is the literal cell
+against the A1 cell on the original criterion, both from that table, and the re-scoring here
+changes only the A1 side, so it does not enter the 69×.
 
 **Table S5.** Decomposition of the held-out criterion: nominal excitation, and a 20% gain error
 in either direction between plant and model.
 
-| criterion | η²(A) | η²(B) | η²(A×B) | residual | η²(B)/η²(A) |
+| criterion | η²(Alg) | η²(Fit) | η²(Alg×Fit) | residual | η²(Fit)/η²(Alg) |
 |---|---|---|---|---|---|
 | original (A1-normalised IAE) | 0.0013 | 0.977 | 0.0079 | 0.014 | 730 |
 | held out, nominal plant | 0.0019 | 0.972 | 0.0088 | 0.018 | 520 |
@@ -137,7 +143,7 @@ in either direction between plant and model.
 
 ## S5.6 The algorithm effect within each cell (Table S6)
 
-The simple effects behind the pooled η²(A) = 0.0013 of §6.4, which is small because the cells
+The simple effects behind the pooled η²(Alg) = 0.0013 of §6.4, which is small because the cells
 rank the five algorithms differently rather than because the algorithms are alike. The first
 two rows are the cells of Table 8; the last two are the remaining cells of the 2 × 2 follow-up
 (S5.7).
@@ -145,7 +151,7 @@ two rows are the cells of Table 8; the last two are the remaining cells of the 2
 **Table S6.** Within-cell algorithm effect on the external criterion, and the spread of the
 five algorithm medians in each cell.
 
-| subsample | η²(A) (simple effect) | spread of algorithm medians |
+| subsample | η²(Alg) (simple effect) | spread of algorithm medians |
 |---|---|---|
 | $J_{F0}$ cell, normalised ((W, P)) | 0.4157 | 1.63× |
 | A1 cell ((I, C)) | 0.3733 | 1.52× |
@@ -158,7 +164,7 @@ five algorithm medians in each cell.
 
 Table 8 changes two things between its cells: the expression minimised (the normalised
 weighted index $J_{F0}$ against the normalised IAE) and the way feasibility enters (only a
-penalty against Deb's constrained dominance rule). Factor B in Table 9 therefore mixes a
+penalty against Deb's constrained dominance rule). Factor Fit in Table 9 therefore mixes a
 scoring effect with a feasibility-treatment effect. The 2 × 2 below separates them on plant A:
 five algorithms, twelve seeds and 420 evaluations per run on the same nine-dimensional box as
 §6, with log₁₀ of the external criterion (the A1-normalised IAE) as response. The two cells
@@ -168,7 +174,8 @@ index); F is the feasibility treatment (P: penalty only; C: Deb's constrained do
 with the four constraints of Table 3).
 
 **Table S7.** External criterion in the 2 × 2 scoring × feasibility design, plant A (60 runs per
-cell).
+cell). Here `C` denotes the constrained feasibility level (Deb dominance), not the 2000 N effort
+clip of §4.2.
 
 | cell | scoring | feasibility | median log₁₀ IAE | median IAE | feasible | within-cell η²(alg) |
 |---|---|---|---:|---:|---:|---:|
@@ -226,3 +233,113 @@ On ranks the scoring factor carries η²(S)=0.750, 0.725 and 0.720, the algorith
 optimise, the feasibility treatment stays at or below 0.010 and the algorithm at or below
 0.008 in log-units; the drop of η²(S) under N+ and N− moves into the residual (plant
 mismatch), not into feasibility.
+
+---
+
+## S5.8 Three non-IAE criteria on the same 240 final solutions (Table S8)
+
+Both the external criterion of §6 and its held-out variants (S5.5) are `mean|e|/(r·T)`, the
+same error functional the A1 cell minimises, so the scoring share of §6.3–§6.4 could in part
+be that alignment rather than the scoring expression itself. The 240 final solutions of S5.7
+were therefore re-scored without re-optimisation on three criteria that are not the IAE:
+
+```
+ITAE = mean(t·|e|) / (r·T²)      time-weighted L1
+RMSE = sqrt(mean e²) / r         instantaneous L2
+PEAK = max|ref − y| / r          L∞, t ≥ 1.2 s
+```
+
+PEAK is read from 1.2 s onward because at the step instant `e = r` for every controller, so
+the instantaneous maximum is identical across all 240 runs; the later window starts 0.2 s
+after the 1 s step. None of the 240 diverged (a diverged run would have been given the fixed
+penalty 10³). The parameters are those archived by the runs themselves
+(`analyze_stage12_noniae.py`, `results/stage12_noniae.json`), and the balanced 2 (S) × 2 (F)
+ANOVA of S5.7 was repeated on log₁₀ of each criterion.
+
+**Table S8.** The same 240 final solutions scored on three non-IAE criteria; ANOVA on log₁₀
+(marginal SS from the full model, residual df = 220).
+
+| criterion | η²(S) | F(S) | η²(F) | F(F) | η²(S×F) | η²(alg) | η²(S×alg) | η²(F×alg) | η²(S×F×alg) | residual |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ITAE | 0.9504 | 8793 | 0.0001 | 1.37 | 0.0053 | 0.0030 | 0.0162 | 0.0008 | 0.0005 | 0.0238 |
+| RMSE | 0.9696 | 17 221 | 0.0002 | 4.36 | 0.0070 | 0.0063 | 0.0040 | 0.0002 | 0.0002 | 0.0124 |
+| PEAK | 0.9037 | 3036 | 0.0000 | 0.04 | 0.0018 | 0.0053 | 0.0219 | 0.0009 | 0.0009 | 0.0655 |
+
+On ranks the same ordering holds: scoring carries η²(S) = 0.7500 in all three criteria,
+feasibility 0.0003, 0.0167 and 0.0018, the algorithm 0.0097, 0.0385 and 0.0074, with S × alg
+0.079, 0.012 and 0.084 and residual 0.129, 0.090 and 0.143.
+
+Cell medians, descriptive:
+
+| criterion | (W, P) | (W, C) | (I, P) | (I, C) |
+|---|---:|---:|---:|---:|
+| ITAE, ×10⁻³ | 1.177 | 0.998 | 0.0178 | 0.0250 |
+| RMSE | 0.1794 | 0.1630 | 0.0277 | 0.0326 |
+| PEAK | 0.8480 | 0.7646 | 0.00666 | 0.00937 |
+
+The pattern of Table S7 does not depend on the IAE family: scoring carries 0.904–0.970 of the
+variance, the feasibility treatment at most 0.0002 (F ≤ 4.4), the algorithm 0.0030–0.0063. The
+two cells with the normalised-IAE objective stay below the weighted-index cells on every
+criterion (5× or more on RMSE, 40× or more on ITAE and PEAK), under the same feasibility split
+(0% against 100%, Table S7). The 0.977 of Table 9 is therefore not a property of sharing the
+IAE form with the A1 criterion.
+
+---
+
+## S5.9 Leave-HHO-out sensitivity of the 2 × 2 ANOVA (Table S9)
+
+HHO consumed 708–816 objective evaluations against 420 for OCO, PSO, DE and GWO (Table 8, D3).
+The archives hold only terminal `J_ext` values, not budget-truncated trajectories, so a truncation
+to 420 cannot be reconstructed offline. The available sensitivity is to drop HHO entirely and
+repeat the log₁₀(`J_ext`) ANOVA of the 2 × 2 in §6.4 and S5.7 on the remaining four algorithms × 12 seeds × four cells
+(n = 192). Effect coding is rebuilt with the last *present* algorithm as reference, so removing
+HHO does not leave an empty reference column.
+
+**Table S9.** The 2 × 2 factorial with and without HHO; marginal η² and F on log₁₀(`J_ext`).
+
+| term | all five (n = 240) η² | all five F | without HHO (n = 192) η² | without HHO F |
+|---|---:|---:|---:|---:|
+| S (scoring: I vs W) | 0.96577 | 13 710.5 | 0.96120 | 9 666.9 |
+| F (feasibility: C vs P) | 0.00002 | 0.28 | 0.00000 | 0.03 |
+| Alg | 0.00127 | 4.50 | 0.00106 | 3.55 |
+| S × F | 0.00545 | 77.3 | 0.00654 | 65.8 |
+| S × Alg | 0.01117 | 39.6 | 0.01301 | 43.6 |
+| F × Alg | 0.00048 | 1.69 | 0.00041 | 1.39 |
+| S × F × Alg | 0.00035 | 1.25 | 0.00027 | 0.92 |
+| residual | 0.01550 | — | 0.01750 | — |
+
+The four cells' within-cell algorithm share (Table S6) changes as follows when HHO is removed:
+(W, P) 0.4157 → 0.4214, (W, C) 0.4565 → 0.3932, (I, P) 0.5764 → 0.6566, (I, C) 0.3733 → 0.4024.
+The scoring share moves by less than half a percentage point, the feasibility main effect stays
+at zero, and the pooled algorithm share stays near 0.001. The unequal budget therefore does not
+drive the headline attribution; three of the four within-cell shares stay in the 39–66% band,
+and the 37–42% range quoted for the 120-run factorial from the four-algorithm cells remains
+representative. Reproduce with `analyze_hho_budget.py` → `results/hho_budget_sensitivity.json`.
+This is a deletion sensitivity, not an equal-budget re-run: the latter cannot be recovered from
+the stored terminal values, and the deviation D3 stands.
+
+---
+
+## S5.10 A second reasonable scoring expression, re-optimised (Table S10)
+
+This check was pre-registered in `results/stage14_prereg.md` before any run. It answers the seventh-round objection that Fit had only two levels, one of them a transplanted index that nobody in the corpus uses on a tracking task, and that the held-out checks re-scored archived finals without re-optimising. The new Fit level H minimises the normalised IAE of `neutral_criterion`'s N0 scenario, with the same four time-domain feasibility proxies applied to that scenario and Deb dominance. Plant, box, `fal` mode, seeds, algorithms and the 20 × 20 evaluation budget are exactly those of §6. One H/PSO seed diverges on the common criterion, so 179 of 180 runs enter the analysis. This is D16.
+
+A first analysis used drop-one-term Type III sums of squares in a treatment-coded model with an interaction block. Those four terms sum to 0.257, not 1, because they do not partition the total sum of squares in this design. The resulting effect shares and the 45-fold ratio derived from them were wrong. They were recomputed before submission with the same Type I decomposition used in §6 and Table 9, entering blocks in the order Alg, Fit and Alg × Fit. The corrected terms sum to 1.000 exactly. This is D17, and every number in this section and in the main text uses the corrected decomposition.
+
+**Table S10.** Three-level factorial with H re-optimised from scratch. Type I Alg → Fit → Alg × Fit on `log10(J_ext)`, n = 179. The rightmost columns give the same decomposition restricted to the two reasonable objectives A1 and H, n = 119 (descriptive, not a separately pre-registered test).
+
+| term | three-level SS | three-level η² | three-level F | reasonable-only η² | reasonable-only F |
+|---|---:|---:|---:|---:|---:|
+| Alg | 0.06392 | 0.00074 | 2.41 | 0.41633 | 21.11 |
+| Fit | 84.30320 | 0.97777 | 6345.91 | 0.02111 | 4.28 |
+| Alg × Fit | 0.76371 | 0.00886 | 14.37 | 0.02522 | 1.28 |
+| residual | 1.08934 | 0.01263 | — | 0.53734 | — |
+| total | 86.22016 | 1.00000 | — | 1.00000 | — |
+
+The displayed sums of squares are rounded to five decimals, so adding the four printed entries gives
+86.22017; the unrounded values in `stage14_analysis.json` add to 86.22016474842735 and partition
+the total exactly. Effect shares were computed from the unrounded values.
+
+Degrees of freedom are 4, 2, 8 and 164 in the three-level model and 4, 1, 4 and 109 in the reasonable-only model. Mean square error is 0.006642 and 0.004359. The three pre-registered outcomes are reported as they came out. H1 passes on the pre-registered three-level design: Fit explains 0.97777 against 0.00074 for Alg. H2 passes: within-cell η²(Alg) is 0.4157 under F0, 0.3733 under A1 and 0.5186 under H. H3 passes: scoring the same 60 H finals on N0, N+ and N- without re-optimisation gives η²(Alg) 0.5266, 0.5438 and 0.4014, ratios of 1.02, 1.05 and 0.77 to the common-criterion value.
+
+The descriptive reasonable-only contrast changes the reading. With F0 removed and A1 compared directly with H, Fit explains 0.02111 while Alg explains 0.41633, a reversal of the pooled attribution. The strong three-level Fit share therefore comes from including the transplanted index, not from a contrast between two defensible tracking objectives. The conditional algorithm effect stays large in both readings. Terminal medians on `J_ext` are 0.005849 for F0 (46 of 60 feasible), 0.000209 for A1 (60 of 60) and 0.000191 for H (4 of 60 under nominal constraints). H reaches a slightly lower nominal median error than A1 but violates the nominal feasibility proxies on 56 of 60 runs, because those proxies were imposed on the held-out scenario during optimisation. Fitness design here includes the choice of feasibility scenario, not only the error functional. The H cell is the only one of the three in which the optimisation objective is not the common external criterion. Reproduce with `analyze_stage14.py` → `results/stage14_analysis.json`.

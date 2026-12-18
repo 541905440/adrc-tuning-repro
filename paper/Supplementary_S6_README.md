@@ -20,11 +20,18 @@ difference <= 1e-5).
 | `run_align.m` | Simulink side of the alignment: for each row of `align_theta_p<N>.csv`, sets `theta` and `fal_mode`, runs the model and saves IAE, y, u |
 | `gen_align.py` | Python side of the alignment: draws the parameter points, runs `adrc_model.simulate()`, writes the CSV and the Python result |
 | `adrc_model.py` | Python closed loop (TD, ESO, NLSEF, ZOH plant) used by `gen_align.py` |
-| `adrc_pipeline.py` | parameter specification and `fal`/`fhan` definitions imported by `adrc_model.py` |
+| `adrc_pipeline.py` | parameter specification (`PARAM_SPEC`, `DIM`, `LB`, `UB`, `decode`) and `fal`/`fhan` definitions imported by `adrc_model.py`; legacy chain-validation script, see note below |
 | `cmp_align.py` | compares the two traces point by point and writes `align_summary.json` |
 | `align_theta_p1.csv`, `align_theta_p2.csv` | the 16 parameter rows per plant (2 `fal` conventions x 8 points: LB, UB, midpoint of the box and five random points) |
 | `align_py_p1.json`, `align_py_p2.json` | Python IAE / J / diagnostics for the same rows (to compare against without re-running Python) |
 | `align_summary.json`, `align_report.txt` | result of the comparison: `n_pairs=32`, `max|dy|=2.037e-10`, `max|du|=2.111e-05`, `max rel(IAE)=9.463e-06` |
+
+Note on `adrc_pipeline.py`: this is the older chain-validation script, and its own header states
+that it is not a reproduction of the source paper and that its numbers are not to be used as
+results. Only its parameter specification and `fal`/`fhan` definitions enter `adrc_model.py`
+(`PARAM_SPEC`, `DIM`, `LB`, `UB`, `decode`); its `simulate()` is called only by the legacy
+fidelity self-test in `adrc_model.py` (run with `python adrc_model.py`), not by `gen_align.py`
+or by the alignment itself.
 
 ## Model conventions
 

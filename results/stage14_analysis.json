@@ -1,0 +1,90 @@
+{
+ "n_old": 120,
+ "n_new": 60,
+ "factorial_3x5": {
+  "n_runs": 179,
+  "n_params": 15,
+  "df_error": 164,
+  "n_cells": 15,
+  "ss_total": 86.22016474842735,
+  "ss_alg": 0.06391592038113458,
+  "ss_fit": 84.30319753176636,
+  "ss_interaction": 0.7637093664013583,
+  "ss_error": 1.0893419298785092,
+  "ms_error": 0.006642328840722617,
+  "eta_alg": 0.0007413105805077971,
+  "F_alg": 2.4056291819399442,
+  "p_alg": 0.05168571857721147,
+  "eta_fit": 0.9777666022530309,
+  "F_fit": 6345.906650610438,
+  "p_fit": 4.688478040890889e-156,
+  "eta_interaction": 0.008857665357398755,
+  "F_interaction": 14.372018171533997,
+  "p_interaction": 8.770209956099103e-16,
+  "eta_error": 0.012634421809062697,
+  "eta_sum": 1.0000000000000002
+ },
+ "factorial_2x5_reasonable": {
+  "n_runs": 119,
+  "n_params": 10,
+  "df_error": 109,
+  "n_cells": 10,
+  "ss_total": 0.8842466458805714,
+  "ss_alg": 0.3681374113674648,
+  "ss_fit": 0.0186682655659291,
+  "ss_interaction": 0.02230257477203401,
+  "ss_error": 0.4751383941751434,
+  "ms_error": 0.004359067836469206,
+  "eta_alg": 0.41632887507405525,
+  "F_alg": 21.11331052751245,
+  "p_alg": 6.541368980519049e-13,
+  "eta_fit": 0.021112056972903102,
+  "F_fit": 4.282627907220222,
+  "p_fit": 0.040868156729385874,
+  "eta_interaction": 0.025222119728624058,
+  "F_interaction": 1.2790908290898977,
+  "p_interaction": 0.2826706556282276,
+  "eta_error": 0.5373369482244175,
+  "eta_sum": 0.9999999999999999
+ },
+ "within_cell_eta_alg": {
+  "F0": 0.41572435789719053,
+  "A1": 0.373272013794042,
+  "H": 0.518584104152339
+ },
+ "H_on_neutral": {
+  "N0": {
+   "n": 60,
+   "eta_alg": 0.5265553613082077
+  },
+  "N+": {
+   "n": 60,
+   "eta_alg": 0.5438066920832888
+  },
+  "N-": {
+   "n": 60,
+   "eta_alg": 0.4014301489129273
+  }
+ },
+ "checks": {
+  "H1": true,
+  "H2": true,
+  "H3": true
+ },
+ "secondary_reasonable_only": {
+  "eta_fit": 0.021112056972903102,
+  "eta_alg": 0.41632887507405525,
+  "fit_over_alg": 0.050710047361350465,
+  "reversal": true
+ },
+ "correction_D17": {
+  "error": "first analysis used non-partitioning Type III drop-one-term SS",
+  "withdrawn": {
+   "eta_fit": 0.2306439204904297,
+   "eta_alg": 0.00506863658117932,
+   "fit_over_alg": 45.5,
+   "H1": false
+  },
+  "reason": "treatment-coded interaction block prevents the four Type III terms from summing to the total SS (they sum to 0.257)"
+ }
+}

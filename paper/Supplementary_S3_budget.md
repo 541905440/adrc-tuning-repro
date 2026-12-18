@@ -12,7 +12,7 @@ cells do not share a scale. The normalised $J_{F0}$ converges near 0.157 and the
 near 2 × 10⁻⁴, four orders of magnitude apart, so the pooled η² measures the difference in
 units rather than an effect of budget.
 
-That analysis reported η²(B) = 1.000 at every truncation. The value is an artefact of
+That analysis reported η²(Fit) = 1.000 at every truncation. The value is an artefact of
 comparing newtons with a normalised IAE, and it is reported here rather than quietly
 dropped, because it is the same class of mistake as §3.1 of the main text: a ratio of unlike
 quantities read as a meaningful weight.
@@ -22,7 +22,7 @@ quantities read as a meaningful weight.
 The valid version truncates **within** a cell, where the scale is common, at 20, 50, 100,
 200 and 400 evaluations. Each run consumed 420, so the last 20 are left unused.
 
-| budget | η²(A), A1 cell | η²(A), $J_{F0}$ cell |
+| budget | η²(Alg), A1 cell | η²(Alg), $J_{F0}$ cell |
 |---|---|---|
 | 20 | 0.000 | 0.000 |
 | 50 | 0.318 | 0.213 |
@@ -44,8 +44,9 @@ algorithm effect is 0.39 (A1) and 0.26 ($J_{F0}$), both far above the 0.10 thres
 fails because the algorithm does not dominate a mixed sample, not because it has no effect,
 and only the first reading appears in the table of §6.2.
 
-Second, the effect peaks at intermediate budget, at 100 evaluations (0.52 and 0.44), and
-declines at 400. This is the signature of a problem with a dominant basin: with more search
+Second, the effect peaks at intermediate budget, at 100 evaluations on the A1 cell (0.523) and 200
+on the $J_{F0}$ cell (0.488), and declines at 400 (0.39 and 0.26). This is the signature of a problem
+with a dominant basin: with more search
 every algorithm drifts toward the same region, so differences shrink. It is consistent with
 §6.4 and it is a property of the problem rather than of the algorithms.
 
